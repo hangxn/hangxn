@@ -63,7 +63,7 @@ Halo! Aku **Farhan**, kreator di balik **Ruang Cerita HQ**. Aku suka mengubah id
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ruangceritahqofficial-ui&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true" width="100%" alt="Activity graph"/>
+
 
 </div>
 
