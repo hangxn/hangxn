@@ -1,75 +1,84 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Ruang%20Cerita%20HQ&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Membangun%20cerita%20lewat%20kode%20%E2%9C%A8&descAlignY=58&descSize=20" width="100%" alt="Ruang Cerita HQ"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=240&section=header&text=hangxn&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Developer%20%7C%20Code%20%E2%80%A2%20Build%20%E2%80%A2%20Ship&descAlignY=60&descSize=20" width="100%" alt="hangxn"/>
 
 <a href="https://github.com/ruangceritahqofficial-ui">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Halo%2C+aku+Farhan+%F0%9F%91%8B;Selamat+datang+di+Ruang+Cerita+HQ+%F0%9F%8E%AC;Web+%E2%80%A2+Android+%E2%80%A2+Konten+Digital;Kode+yang+hidup%2C+cerita+yang+berarti+%E2%9C%A8" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+hangxn+%F0%9F%92%BB;I+build+clean%2C+fast+%26+scalable+applications;JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+Kotlin;Turning+ideas+into+production-ready+code+%F0%9F%9A%80" alt="Typing animation"/>
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=ruangceritahqofficial-ui&label=Profile%20views&color=0ea5e9&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/ruangceritahqofficial-ui?label=Followers&style=for-the-badge&color=8b5cf6&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/badge/Indonesia-%F0%9F%87%AE%F0%9F%87%A9-ef4444?style=for-the-badge" alt="Indonesia"/>
-  <img src="https://img.shields.io/badge/Status-Building%20something%20cool-22c55e?style=for-the-badge" alt="Status"/>
+  <img src="https://komarev.com/ghpvc/?username=ruangceritahqofficial-ui&label=Profile%20views&color=0891b2&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/ruangceritahqofficial-ui?label=Followers&style=for-the-badge&color=7c3aed&logo=github" alt="Followers"/>
+  <img src="https://img.shields.io/badge/Indonesia-%F0%9F%87%AE%F0%9F%87%A9-0f172a?style=for-the-badge" alt="Indonesia"/>
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-16a34a?style=for-the-badge" alt="Open to collaboration"/>
 </p>
 
 </div>
 
 ---
 
-## 🌌 Tentang Aku
+## 👨‍💻 About Me
 
-> **Setiap baris kode adalah awal sebuah cerita.**
+```javascript
+const hangxn = {
+  role: "Software Developer",
+  focus: ["Web Development", "Android Development", "Automation", "AI Tools"],
+  stack: ["JavaScript", "TypeScript", "Java", "Kotlin", "Python"],
+  principles: ["Clean code", "Performance first", "Ship fast, iterate faster"],
+  motto: "Code. Build. Ship. Repeat. 🚀",
+};
+```
 
-Halo! Aku **Farhan**, kreator di balik **Ruang Cerita HQ**. Aku suka mengubah ide menjadi karya digital — mulai dari website, aplikasi Android, sampai konten dan alat bantu kreatif.
+I'm a developer who loves turning ideas into **fast, clean, and scalable** software — from modern web apps and Android experiences to automation tools that make creative work effortless.
 
-- 🎬 Sedang membangun ekosistem **Ruang Cerita HQ**
-- 💻 Tertarik pada **web, Android, otomasi, dan AI**
-- 🎨 Suka desain yang bersih, cepat, dan terasa hidup
-- 🚀 Prinsipku: **buat, uji, perbaiki, lalu buat lebih keren lagi**
-- ☕ Ditenagai kopi, rasa penasaran, dan playlist yang tepat
+- 🔭 Currently building digital products and developer tools
+- 🌱 Always learning: system design, AI engineering, and modern frameworks
+- ⚡ Fun fact: I debug best with coffee and a good playlist ☕
+- 🤝 Open to collaboration on interesting open-source projects
 
 ---
 
-## 🛠️ Teknologi & Alat
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,html,css,java,kotlin,androidstudio,git,github,vscode,figma&theme=dark&perline=10" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,html,css,tailwind&theme=dark&perline=8" alt="Frontend and backend stack"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,androidstudio,git,github,vscode,linux&theme=dark&perline=8" alt="Mobile and tools stack"/>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 
 </div>
 
 ---
 
-## 📊 Statistik GitHub
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ruangceritahqofficial-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6&text_color=c9d1d9&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruangceritahqofficial-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ruangceritahqofficial-ui&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa&text_color=c9d1d9&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruangceritahqofficial-ui&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=ruangceritahqofficial-ui&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=8b5cf6&currStreakLabel=38bdf8" alt="GitHub streak"/>
-
-<br/>
-
-
+<img src="https://streak-stats.demolab.com?user=ruangceritahqofficial-ui&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-## 🐍 Ular Kontribusi
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -83,23 +92,23 @@ Halo! Aku **Farhan**, kreator di balik **Ruang Cerita HQ**. Aku suka mengubah id
 
 ---
 
-## 🎯 Fokus Saat Ini
+## ⚙️ Developer Mode
 
 ```text
-╔══════════════════════════════════════════════════════╗
-║  RUANG CERITA HQ                                     ║
-║  ──────────────────────────────────────────────────  ║
-║  🎬 Konten & cerita digital                          ║
-║  🌐 Website yang cepat dan cantik                    ║
-║  📱 Aplikasi Android yang berguna                     ║
-║  🤖 Otomasi & AI untuk kerja kreatif                  ║
-╚══════════════════════════════════════════════════════╝
+$ hangxn --status
+──────────────────────────────────────────────
+  MODE        : building
+  FOCUS       : web • android • automation • ai
+  WORKFLOW    : plan → code → test → ship
+  PHILOSOPHY  : clean code, real impact
+──────────────────────────────────────────────
+$ █
 ```
 
 <div align="center">
 
-### 💬 *"Cerita terbaik belum ditulis. Ayo kita buat."*
+### 💬 *"First, solve the problem. Then, write the code."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&animation=twinkling" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12&height=130&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>
