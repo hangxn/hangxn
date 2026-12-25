@@ -57,12 +57,9 @@ if it doesn't make the product better, it doesn't ship.
 
 ## `04 — STATS`
 
+<img src="./assets/numbers.svg" width="100%" alt="By the numbers: 5 live projects, 324 AI skills, 35 KB indxgams, 24H GEBUKARA campaign"/>
+
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hangxn&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=aaaaaa&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hangxn&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=aaaaaa" alt="Top languages"/>
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=hangxn&hide_border=true&background=000000&stroke=333333&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=aaaaaa&sideLabels=aaaaaa&dates=777777" alt="GitHub streak"/>
 

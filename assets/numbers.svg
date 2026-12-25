@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <style>
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+  <rect width="1200" height="220" fill="#000000"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#ffffff"/>
+  <rect x="0" y="217" width="1200" height="3" fill="#ffffff"/>
+  <line x1="300" y1="28" x2="300" y2="192" stroke="#333333" stroke-width="2"/>
+  <line x1="600" y1="28" x2="600" y2="192" stroke="#333333" stroke-width="2"/>
+  <line x1="900" y1="28" x2="900" y2="192" stroke="#333333" stroke-width="2"/>
+  <g text-anchor="middle" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-weight="900" fill="#ffffff">
+    <text x="150" y="118" font-size="84">05</text>
+    <text x="450" y="118" font-size="84">324</text>
+    <text x="750" y="118" font-size="84">35<tspan font-size="40">KB</tspan></text>
+    <text x="1050" y="118" font-size="84">24<tspan font-size="40">H</tspan></text>
+  </g>
+  <g text-anchor="middle" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#999999" letter-spacing="2">
+    <text x="150" y="162">LIVE PROJECTS</text>
+    <text x="450" y="162">AI SKILLS INSTALLED</text>
+    <text x="750" y="162">INDXGAMS, GZIPPED</text>
+    <text x="1050" y="162">GEBUKARA CAMPAIGN</text>
+  </g>
+  <circle class="pulse" cx="40" cy="44" r="7" fill="#ffffff"/>
+  <text x="58" y="50" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#aaaaaa" letter-spacing="3">BY THE NUMBERS</text>
+</svg>
