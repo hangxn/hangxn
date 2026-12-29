@@ -443,7 +443,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config', type=Path, default=ROOT / 'config.json')
     parser.add_argument('--username', help='override the account in config.json')
-    parser.add_argument('--avatar', type=Path, default=ROOT / 'assets' / 'avatar.png')
+    parser.add_argument('--avatar', type=Path, default=ROOT / 'assets' / 'farhan.webp')
     parser.add_argument('--demo', action='store_true', help='use deterministic sample data, no API access')
     args = parser.parse_args()
     try:

@@ -2,7 +2,7 @@
 
 1. On GitHub, create a **public** repository named exactly like your login, for example `your-username/your-username`. If that profile repository already exists, add these files to it rather than replacing its history. The workflow runs automatically once you push it to the profile repo’s default branch.
 2. Edit `config.json`: set your actual login, display name, subtitle, city, five or six milestones, technology list, and social links. Leave an optional social link empty to hide it; an empty `github` link uses the configured login. Technology `icon` values are the filenames (without `.svg`) in `assets/icons/`.
-3. Optional: save your own photo as `assets/avatar.png`. A centered face with good contrast works best; the generator crops it to a square. Commit the photo so the workflow can read it. Use only a photo you intend to publish in the public repository. Without a photo, the banner uses a geometric pixel avatar.
+3. The header avatar is generated from `assets/farhan.webp`. Replace that file with your own photo (PNG, JPEG, or WebP, keeping the filename) to use a different portrait. A centered face with good contrast works best; the generator crops it to a square. Commit the photo so the workflow can read it. Without a readable photo at that path, the banner uses a geometric pixel avatar.
 4. Preview locally:
 
    ```sh
