@@ -3,19 +3,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="dist/header-light.svg">
-  <img alt="YOUR NAME — Profile banner" src="dist/header-dark.svg" width="900">
+  <img alt="hangxn — Profile banner" src="dist/header-dark.svg" width="900">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="dist/about-light.svg">
-  <img alt="YOUR NAME — About and milestone log" src="dist/about-dark.svg" width="900">
+  <img alt="hangxn — About and milestone log" src="dist/about-dark.svg" width="900">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="dist/stack-light.svg">
-  <img alt="YOUR NAME — Technology stack" src="dist/stack-dark.svg" width="900">
+  <img alt="hangxn — Technology stack" src="dist/stack-dark.svg" width="900">
 </picture>
 
 > Change the display name, bio milestones, stack, and social links in [`config.json`](config.json). GitHub activity and public pinned projects update automatically. See [`SETUP.md`](SETUP.md) for photo and workflow setup.
