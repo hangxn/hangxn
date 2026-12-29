@@ -1,0 +1,97 @@
+{
+  "username": "hangxn",
+  "name": "YOUR NAME",
+  "subtitle": "Full-stack developer",
+  "location": "your-city",
+  "milestones": [
+    {
+      "hash": "0c7c947",
+      "message": "Your current focus goes here",
+      "date": "2026-01"
+    },
+    {
+      "hash": "ab812cd",
+      "message": "Add a project you are proud of",
+      "date": "2025-11"
+    },
+    {
+      "hash": "14f9a2c",
+      "message": "Highlight a tool or language you learned",
+      "date": "2025-09"
+    },
+    {
+      "hash": "7bf341d",
+      "message": "Add an open-source milestone",
+      "date": "2025-06"
+    },
+    {
+      "hash": "3c219fa",
+      "message": "Tell readers how you got started",
+      "date": "2025-01"
+    }
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
+      "name": "Vite",
+      "icon": "vite"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Postgres",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Figma",
+      "icon": "figma"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    }
+  ],
+  "socials": {
+    "instagram": "",
+    "github": "",
+    "linkedin": "",
+    "email": ""
+  }
+}
