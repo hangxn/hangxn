@@ -18,6 +18,7 @@
   <img alt="hangxn — Technology stack" src="dist/stack-dark.svg" width="900">
 </picture>
 
+> Change the display name, bio milestones, stack, and social links in [`config.json`](config.json). GitHub activity and public pinned projects update automatically. See [`SETUP.md`](SETUP.md) for photo and workflow setup.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/stats-dark.svg">
